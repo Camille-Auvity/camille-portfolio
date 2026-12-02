@@ -190,9 +190,9 @@
           <!-- Colonne gauche : texte -->
           <div class="about-text">
             <p>
-              After a scientific preparatory program, I am bridging the gap between Data Science (AI, Machine Learning, Deep Learning) and Market Finance. Currently a Quantitative Analyst at Silex Investment Partners, I design and calibrate stress-test scenarios on structured products, analyze market fluctuations through Greeks decomposition, and optimize autocall structures via correlation and volatility dispersion analysis. This experience allows me to combine technical rigor with a deep understanding of derivatives and cross-asset strategies.            </p>
+              After a scientific preparatory program, I am bridging the gap between Data Science (AI, Machine Learning, Deep Learning) and Market Finance. After a Quantitative Analyst role at Silex Investment Partners, where I designed and calibrated stress-test scenarios on structured products, analyzed market fluctuations through Greeks decomposition, and optimized autocall structures via correlation and volatility dispersion analysis, I am now pursuing an MSc in Financial Engineering at EDHEC. This experience allows me to combine technical rigor with a deep understanding of derivatives and cross-asset strategies.            </p>
             <p>
-              My academic and professional journey has naturally led me toward artificial intelligence and quantitative analysis. From developing deep learning models for anomaly detection at Videtics to my current work on implied volatility surfaces and structuring, I strive to transform complex data into a strategic lever for decision-making and financial engineering.            </p>
+              My academic and professional journey has naturally led me toward artificial intelligence and quantitative analysis. From developing deep learning models for anomaly detection at Videtics to my work at Silex on implied volatility surfaces and structuring, I strive to transform complex data into a strategic lever for decision-making and financial engineering.            </p>
             <p>
               Beyond data and AI, I am an independent photographer and a dedicated athlete. Whether it’s reaching a 0 handicap in golf or completing a marathon in 3h38, I thrive on challenges that demand precision, creativity, and endurance—values I carry into every professional project I take on.            </p>
           </div>
@@ -357,17 +357,30 @@
             <div class="internship-header">
               <img src="./assets/images/silex_partners_logo.jpeg" class="internship-logo" alt="Silex logo">
               <div class="internship-info">
-                <div class="internship-header">Data & Pricer / Structurer Intern — Silex Investments Partners</div>
-                <div class="internship-dates">Mars 2026 – August 2026 · Geneva, Switzerland</div>
+                <div class="internship-header">Quantitative Analyst — Silex Investment Partners</div>
+                <div class="internship-dates">March 2026 – August 2026 · Geneva, Switzerland</div>
               </div>
             </div>
             
             <ul class="internship-tasks">
-              <li>Design and calibration of stress-test scenarios (shocks on spots, volatility surfaces, and correlation matrices) to assess
-                structured product resilience. Quantitative analysis of market price fluctuations via Greeks decomposition using LexiFi.</li>
-              <li>Identification of exogenous market factors (issuer spread adjustments, margin smoothing) and valuation residual analysis.</li>
-              <li>Developed a methodology for extracting and impliciting volatility surfaces via LexiFi. Implemented a market data storage
-                infrastructure for pricing model backtesting.</li>
+              <li>Designed and calibrated stress-test scenarios (shocks on spots, volatility surfaces and correlation) to assess structured product resilience. Quantitative analysis of market price fluctuations via Greeks decomposition across the client base.</li>
+              <li>Optimized worst-of basket composition via correlation and volatility dispersion analysis to maximize autocall coupon levels under given risk constraints for the structuring team.</li>
+              <li>Developed a methodology for extracting and interpolating implied volatility surfaces via LexiFi. Implemented a market data storage infrastructure for pricing model backtesting.</li>
+            </ul>
+          </div> 
+          <div class="internship-card">
+            <!-- Example internship card -->
+            <div class="internship-header">
+              <img src="./assets/images/C.png" class="internship-logo" alt="Personal project">
+              <div class="internship-info">
+                <div class="internship-header">Personal Project — Quantitative Strategy Development</div>
+                <div class="internship-dates">January 2026 – May 2026</div>
+              </div>
+            </div>
+            
+            <ul class="internship-tasks">
+              <li>Built a real-time 0DTE options monitor on the S&amp;P 500 (Interactive Brokers API) computing Greeks up to third order.</li>
+              <li>Developed a minute-by-minute pipeline tracking volume surges and dealer positioning to flag high risk/reward signals (1:10).</li>
             </ul>
           </div> 
           <div class="internship-card">
@@ -375,8 +388,8 @@
             <div class="internship-header">
               <img src="./assets/images/videtics.png" class="internship-logo" alt="Videtics logo">
               <div class="internship-info">
-                <div class="internship-header">Data Science Intern — Videtics</div>
-                <div class="internship-dates">May 2025 – August 2025 · Sophia Antipolis, France</div>
+                <div class="internship-header">Data Scientist — Videtics</div>
+                <div class="internship-dates">April 2025 – July 2025 · Sophia Antipolis, France</div>
               </div>
             </div>
             
@@ -393,14 +406,13 @@
             <div class="internship-header">
               <img src="./assets/images/KPG_synergie_orange-vf.png" class="internship-logo" alt="KPG logo">
               <div class="internship-info">
-                <div class="internship-header">CEO Assisant Intern — Key Performance Group</div>
-                <div class="internship-dates">August 2023 – December 2023 · Los Angeles, USA</div>
+                <div class="internship-header">CEO Assistant — Performance Group</div>
+                <div class="internship-dates">July 2023 – December 2023 · Los Angeles, USA</div>
               </div>
             </div>
             
             <ul class="internship-tasks">
               <li>Managed large-scale processes, ensuring high-quality and timely responses to digital project proposals (4 bids won).</li>
-              <li>Designed and implemented a complete PyTorch training pipeline, including data augmentation, model architecture, custom loss functions, evaluation metrics and Grad-CAM for explainability.</li>
               <li>Built strong client relationships through effective communication and deep understanding of business objectives.</li>
               <li>Led digital teams, fostering high-performance environments and contributing to ad strategy creation through quantitative analysis and reporting.</li>
             </ul>
@@ -449,6 +461,42 @@
                 - PROJECT_PAGE_NAME.html: the html filename for the project (must be in project-pages folder)
           -->
           <div class="project-card">
+            <img src="./assets/images/argus-platform.jpg" class="project-image">
+            <div class="project-card-text-container">
+              <div class="subheader-text project-title">Argus — Quant Pricing &amp; Risk Platform</div>
+              <div class="body-text project-card-text">A pricing and risk platform covering vanilla, American, barrier, digital, Asian and autocall options, with Heston, SVI/Dupire volatility surfaces, VaR, stress tests and CDS. The Python engine (numpy/scipy) runs directly in the browser via WebAssembly — no server. Built with FastAPI and React, 111 tests.</div>
+            </div>
+            <a class="button" href="https://camille-auvity.github.io/argus/">
+              <span class="button-text">Live demo</span>
+              <image src="./assets/icons/arrow-right.svg" class="right-arrow-icon"/>
+            </a>
+          </div>
+
+          <div class="project-card">
+            <img src="./assets/images/vol-timing-equity-curves.png" class="project-image">
+            <div class="project-card-text-container">
+              <div class="subheader-text project-title">Multi-asset vol-timing: can it beat the S&amp;P 500?</div>
+              <div class="body-text project-card-text">Does a volatility-managed equity/bonds/gold portfolio beat the S&amp;P 500? Extends Moreira–Muir (2017) to a walk-forward, cost-aware multi-asset backtest. Sharpe 0.92 vs 0.67 and max drawdown −11.5% vs −46%, but the edge is not statistically significant (Jobson–Korkie–Memmel, p = 0.31) — reported honestly.</div>
+            </div>
+            <a class="button" href="https://github.com/Camille-Auvity/multi-asset-vol-timing">
+              <span class="button-text">Read More</span>
+              <image src="./assets/icons/arrow-right.svg" class="right-arrow-icon"/>
+            </a>
+          </div>
+
+          <div class="project-card">
+            <img src="./assets/images/transfer-fee-comparison.png" class="project-image">
+            <div class="project-card-text-container">
+              <div class="subheader-text project-title">Football Transfer Fee Prediction</div>
+              <div class="body-text project-card-text">Can ML predict football transfer fees better than Transfermarkt's market value? Models the fee/value spread with XGBoost, LightGBM and CatBoost on a chronological split, with a national-team Elo feature. R² of 0.826 vs 0.738 for Transfermarkt alone; beats it on ~61% of test transfers.</div>
+            </div>
+            <a class="button" href="https://github.com/Camille-Auvity/transfer-fee-prediction">
+              <span class="button-text">Read More</span>
+              <image src="./assets/icons/arrow-right.svg" class="right-arrow-icon"/>
+            </a>
+          </div>
+
+          <div class="project-card">
             <img src="./assets/images/GraficoPesos_MV.png" class="project-image">
             <div class="project-card-text-container">
               <div class="subheader-text project-title">Factor-Based Investment Portfolio Analysis/Optimization</div>
@@ -473,12 +521,12 @@
           </div>
 
           <div class="project-card">
-            <img src="./assets/images/Projection cluster k-means 3D.png" class="project-image">
+            <img src="./assets/images/Simulating and pricing photo.png" class="project-image">
             <div class="project-card-text-container">
-              <div class="subheader-text project-title">Runner's performance prediction</div>
-              <div class="body-text project-card-text">The project uses training data to assess, monitor, and predict runners’ performance through machine learning, in order to optimize their training sessions and suggest routes tailored to their level.</div>
+              <div class="subheader-text project-title">Simulating and pricing financial options</div>
+              <div class="body-text project-card-text">This project uses Monte Carlo methods to simulate Brownian motions and evaluate the price of financial options (European and Asian), providing a practical approach to understanding derivatives pricing.</div>
             </div>
-            <a class="button" href="https://github.com/Camille-Auvity/Runner-s-Performance">
+            <a class="button" href="https://github.com/Camille-Auvity/Simulating-and-pricing-financial-options">
               <span class="button-text">Read More</span>
               <image src="./assets/icons/arrow-right.svg" class="right-arrow-icon"/>
             </a>
@@ -497,24 +545,24 @@
           </div>
 
           <div class="project-card">
-            <img src="./assets/images/Simulating and pricing photo.png" class="project-image">
+            <img src="./assets/images/Projection cluster k-means 3D.png" class="project-image">
             <div class="project-card-text-container">
-              <div class="subheader-text project-title">Simulating and pricing financial options</div>
-              <div class="body-text project-card-text">This project uses Monte Carlo methods to simulate Brownian motions and evaluate the price of financial options (European and Asian), providing a practical approach to understanding derivatives pricing.</div>
+              <div class="subheader-text project-title">Runner's performance prediction</div>
+              <div class="body-text project-card-text">The project uses training data to assess, monitor, and predict runners’ performance through machine learning, in order to optimize their training sessions and suggest routes tailored to their level.</div>
             </div>
-            <a class="button" href="https://github.com/Camille-Auvity/Simulating-and-pricing-financial-options">
+            <a class="button" href="https://github.com/Camille-Auvity/Runner-s-Performance">
               <span class="button-text">Read More</span>
               <image src="./assets/icons/arrow-right.svg" class="right-arrow-icon"/>
             </a>
           </div>
 
           <div class="project-card">
-            <img src="./assets/images/cluster.png" class="project-image">
+            <img src="./assets/images/regressionavancee.gif" class="project-image">
             <div class="project-card-text-container">
-              <div class="subheader-text project-title">Clustering and Classification</div>
-              <div class="body-text project-card-text">Applying clustering and classification methods to various datasets : diabetes and iris form.</div>
+              <div class="subheader-text project-title">Advanced Regression Methods</div>
+              <div class="body-text project-card-text">Build a robust and generalizable model capable of predicting y for unseen data (Xtest) by exploring and comparing several modern regression approaches. Feature engineering and model regularization / Comparative analysis of regression techniques / RMSE-based model evaluation and optimization</div>
             </div>
-            <a class="button" href="https://github.com/Camille-Auvity/Clustering-and-Classification">
+            <a class="button" href="https://github.com/Camille-Auvity/Advanced-Regression-Methods">
               <span class="button-text">Read More</span>
               <image src="./assets/icons/arrow-right.svg" class="right-arrow-icon"/>
             </a>
@@ -531,18 +579,6 @@
               <image src="./assets/icons/arrow-right.svg" class="right-arrow-icon"/>
             </a>
           </div> -->
-
-          <div class="project-card">
-            <img src="./assets/images/regressionavancee.gif" class="project-image">
-            <div class="project-card-text-container">
-              <div class="subheader-text project-title">Advanced Regression Methods</div>
-              <div class="body-text project-card-text">Build a robust and generalizable model capable of predicting y for unseen data (Xtest) by exploring and comparing several modern regression approaches. Feature engineering and model regularization / Comparative analysis of regression techniques / RMSE-based model evaluation and optimization</div>
-            </div>
-            <a class="button" href="https://github.com/Camille-Auvity/Advanced-Regression-Methods">
-              <span class="button-text">Read More</span>
-              <image src="./assets/icons/arrow-right.svg" class="right-arrow-icon"/>
-            </a>
-          </div>
         </div>
       </div>
 
